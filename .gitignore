@@ -1,0 +1,4 @@
+.ropeproject
+src/analytics/__pycache__
+src/pages/__pycache__
+.venv
